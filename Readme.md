@@ -4,9 +4,9 @@ Working model of Google File System in Python 3
 
 ### How to Run :
 
-- In one terminal, run **python3 Master_Server.py** to start master server.
-- In other terminal, run **python3 Chunk_Server.py** to start chunk servers.
-- From the third terminal, run **python3 Client.py**.
+- In one terminal, run **python Master_Server.py** to start master server.
+- In other terminal, run **python Chunk_Server.py** to start chunk servers.
+- From the third terminal, run **python Client.py**.
 
 ### Syntax :
 
